@@ -1,0 +1,10 @@
+{
+  "label": "AI: Align README setup details with CraftPages",
+  "at": "2026-12-08T23:39:32.506Z",
+  "files": [
+    {
+      "path": "README.md",
+      "existed": true
+    }
+  ]
+}

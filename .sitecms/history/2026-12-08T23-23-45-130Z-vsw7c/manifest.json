@@ -1,0 +1,134 @@
+{
+  "label": "Blog: publish",
+  "at": "2026-12-08T23:23:45.130Z",
+  "files": [
+    {
+      "path": ".sitecms/drafts/261ce214bef1.html",
+      "existed": false
+    },
+    {
+      "path": "blog/whats-the-future-of-my-technical-content-in-an-ai-world/index.html",
+      "existed": false
+    },
+    {
+      "path": "blog/im-not-giving-up-on-wordpress-just-yet/index.html",
+      "existed": false
+    },
+    {
+      "path": "blog/black-friday-is-coming-but-my-wishlist-is-smaller-than-ever/index.html",
+      "existed": false
+    },
+    {
+      "path": "blog/not-everything-i-build-needs-to-be-a-product/index.html",
+      "existed": false
+    },
+    {
+      "path": "blog/need-it-so-build-it/index.html",
+      "existed": false
+    },
+    {
+      "path": "blog/opinions-subscriptions/index.html",
+      "existed": false
+    },
+    {
+      "path": "blog/lighter-less-polished/index.html",
+      "existed": false
+    },
+    {
+      "path": "blog/index.html",
+      "existed": true
+    },
+    {
+      "path": "blog/tag/wordpress/index.html",
+      "existed": true
+    },
+    {
+      "path": "blog/tag/ai/index.html",
+      "existed": true
+    },
+    {
+      "path": "blog/tag/note/index.html",
+      "existed": true
+    },
+    {
+      "path": "blog/tag/static/index.html",
+      "existed": true
+    },
+    {
+      "path": "blog/tag/deals/index.html",
+      "existed": true
+    },
+    {
+      "path": "blog/tag/black-friday/index.html",
+      "existed": true
+    },
+    {
+      "path": "blog/tag/reflection/index.html",
+      "existed": true
+    },
+    {
+      "path": "blog/tag/bunny/index.html",
+      "existed": true
+    },
+    {
+      "path": "blog/tag/chrome/index.html",
+      "existed": true
+    },
+    {
+      "path": "blog/category/reflections/index.html",
+      "existed": true
+    },
+    {
+      "path": "blog/feed.xml",
+      "existed": true
+    },
+    {
+      "path": "assets/craftpages-blocks.css",
+      "existed": true
+    },
+    {
+      "path": "whats-the-future-of-my-technical-content-in-an-ai-world/index.html",
+      "existed": true
+    },
+    {
+      "path": "im-not-giving-up-on-wordpress-just-yet/index.html",
+      "existed": true
+    },
+    {
+      "path": "black-friday-is-coming-but-my-wishlist-is-smaller-than-ever/index.html",
+      "existed": true
+    },
+    {
+      "path": "not-everything-i-build-needs-to-be-a-product/index.html",
+      "existed": true
+    },
+    {
+      "path": "need-it-so-build-it/index.html",
+      "existed": true
+    },
+    {
+      "path": "opinions-subscriptions/index.html",
+      "existed": true
+    },
+    {
+      "path": "lighter-less-polished/index.html",
+      "existed": true
+    },
+    {
+      "path": "index.html",
+      "existed": true
+    },
+    {
+      "path": "_redirects",
+      "existed": true
+    },
+    {
+      "path": ".htaccess",
+      "existed": true
+    },
+    {
+      "path": "sitemap.xml",
+      "existed": true
+    }
+  ]
+}

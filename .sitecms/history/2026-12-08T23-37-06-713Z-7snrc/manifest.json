@@ -1,0 +1,34 @@
+{
+  "label": "AI: Restore article styling across existing posts",
+  "at": "2026-12-08T23:37:06.713Z",
+  "files": [
+    {
+      "path": "blog/black-friday-is-coming-but-my-wishlist-is-smaller-than-ever/index.html",
+      "existed": true
+    },
+    {
+      "path": "blog/im-not-giving-up-on-wordpress-just-yet/index.html",
+      "existed": true
+    },
+    {
+      "path": "blog/not-everything-i-build-needs-to-be-a-product/index.html",
+      "existed": true
+    },
+    {
+      "path": "blog/lighter-less-polished/index.html",
+      "existed": true
+    },
+    {
+      "path": "blog/need-it-so-build-it/index.html",
+      "existed": true
+    },
+    {
+      "path": "blog/opinions-subscriptions/index.html",
+      "existed": true
+    },
+    {
+      "path": "blog/whats-the-future-of-my-technical-content-in-an-ai-world/index.html",
+      "existed": true
+    }
+  ]
+}

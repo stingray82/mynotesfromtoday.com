@@ -1,0 +1,18 @@
+# craftpages:redirects start (managed by CraftPages, edits here are replaced)
+ErrorDocument 404 /404.html
+# craftpages:redirects end
+
+# craftpages:blog start (managed by CraftPages, edits here are replaced)
+<IfModule mod_alias.c>
+  RedirectMatch 301 ^/notes/a-place-for-the-in-between(/|/index\.html)?$ /blog/
+  RedirectMatch 301 ^/notes(/|/index\.html)?$ /blog/
+  RedirectMatch 301 ^/a-place-for-the-in-between(/|/index\.html)?$ /blog/
+  RedirectMatch 301 ^/whats-the-future-of-my-technical-content-in-an-ai-world(/|/index\.html)?$ /blog/whats-the-future-of-my-technical-content-in-an-ai-world/
+  RedirectMatch 301 ^/im-not-giving-up-on-wordpress-just-yet(/|/index\.html)?$ /blog/im-not-giving-up-on-wordpress-just-yet/
+  RedirectMatch 301 ^/black-friday-is-coming-but-my-wishlist-is-smaller-than-ever(/|/index\.html)?$ /blog/black-friday-is-coming-but-my-wishlist-is-smaller-than-ever/
+  RedirectMatch 301 ^/not-everything-i-build-needs-to-be-a-product(/|/index\.html)?$ /blog/not-everything-i-build-needs-to-be-a-product/
+  RedirectMatch 301 ^/need-it-so-build-it(/|/index\.html)?$ /blog/need-it-so-build-it/
+  RedirectMatch 301 ^/opinions-subscriptions(/|/index\.html)?$ /blog/opinions-subscriptions/
+  RedirectMatch 301 ^/lighter-less-polished(/|/index\.html)?$ /blog/lighter-less-polished/
+</IfModule>
+# craftpages:blog end
