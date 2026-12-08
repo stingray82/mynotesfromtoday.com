@@ -1,5 +1,5 @@
 {
-  "post": "notes/a-place-for-the-in-between/index.html",
+  "post": "a-place-for-the-in-between/index.html",
   "list": "blog/index.html",
   "postLayout": {
     "regions": [
@@ -41,7 +41,8 @@
       "hint": "time “10 October 2026”"
     },
     "image": null,
-    "category": {
+    "category": null,
+    "tags": {
       "path": [
         2,
         0,
@@ -55,7 +56,6 @@
       ],
       "hint": "span.topic “Field notes”"
     },
-    "tags": null,
     "author": [],
     "keepOnly": true,
     "remove": [
@@ -70,18 +70,6 @@
         "tag": "span",
         "classes": [],
         "hint": "span “3 min read”"
-      },
-      {
-        "path": [
-          2,
-          0,
-          1,
-          1,
-          0
-        ],
-        "tag": "p",
-        "classes": [],
-        "hint": "p “Field notes10 October 20263 minute read”"
       }
     ]
   },
@@ -224,6 +212,7 @@
   "unpublished": [
     "notes/a-place-for-the-in-between/index.html",
     "notes/index.html",
-    "blog/index.html"
+    "blog/index.html",
+    "a-place-for-the-in-between/index.html"
   ]
 }

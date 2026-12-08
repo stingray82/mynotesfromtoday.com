@@ -15,9 +15,11 @@
     "exclude": [
       ".DS_Store",
       "Thumbs.db",
-      "*.bak*"
+      "*.bak*",
+      "/a-place-for-the-in-between/index.html"
     ],
-    "connectionHint": "ftp:mynotesfromtoday@uk.storage.bunnycdn.com:21"
+    "connectionHint": "ftp:mynotesfromtoday@uk.storage.bunnycdn.com:21",
+    "domains": []
   },
   "images": {
     "maxWidth": 2400,
@@ -28,7 +30,8 @@
   "optimize": {
     "minify": false,
     "cache": false,
-    "inlineCssKb": 0
+    "inlineCssKb": 0,
+    "responsive": false
   },
   "editing": {
     "codeEditor": false
@@ -50,6 +53,8 @@
     "postsPerPage": 10,
     "title": "Blog",
     "scheduleDeploy": false,
-    "emptyText": "No posts yet."
-  }
+    "emptyText": "No posts yet.",
+    "formerListPaths": []
+  },
+  "notPages": []
 }
