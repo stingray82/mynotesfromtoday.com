@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6f0">
+  <meta name="description" content="Earlier this month, I published an article entitled Why I Fear It's Time for Me to Give Up on SureCart . In that article, I explored some of the reasons why I'm…">
+  
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="My SureCart Decision: Putting Customers First and Moving to Lifetime Licences">
+  <meta property="og:description" content="Earlier this month, I published an article entitled Why I Fear It's Time for Me to Give Up on SureCart . In that article, I explored some of the reasons why I'm…">
+  <meta property="og:url" content="https://mynotesfromtoday.com/blog/my-surecart-decision-putting-customers-first-and-moving-to-lifetime-licences/">
+  <meta property="og:image" content="https://mynotesfromtoday.com/assets/img/putting-customers-first.efa6e4.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://mynotesfromtoday.com/blog/my-surecart-decision-putting-customers-first-and-moving-to-lifetime-licences/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" href="/feed.xml" type="application/rss+xml" title="My Notes from Today RSS feed">
+  <link rel="stylesheet" href="/assets/site.css">
+  <title>My SureCart Decision: Putting Customers First and Moving to Lifetime Licences · mynotesfromtoday.com</title>
+<meta name="twitter:title" content="My SureCart Decision: Putting Customers First and Moving to Lifetime Licences · mynotesfromtoday.com">
+<meta name="twitter:description" content="Earlier this month, I published an article entitled Why I Fear It's Time for Me to Give Up on SureCart . In that article, I explored some of the reasons why I'm…">
+<meta name="twitter:image" content="https://mynotesfromtoday.com/assets/img/putting-customers-first.efa6e4.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"My SureCart Decision: Putting Customers First and Moving to Lifetime Licences","description":"Earlier this month, I published an article entitled Why I Fear It's Time for Me to Give Up on SureCart . In that article, I explored some of the reasons why I'm…","datePublished":"2026-12-19T12:30:54.459Z","dateModified":"2026-12-19T12:34:38.042Z","mainEntityOfPage":"https://mynotesfromtoday.com/blog/my-surecart-decision-putting-customers-first-and-moving-to-lifetime-licences/","image":"https://mynotesfromtoday.com/assets/img/putting-customers-first.efa6e4.jpg","keywords":"SureCart, Subscriptions","articleSection":"Reflections","publisher":{"@type":"Organization","name":"mynotesfromtoday.com"}}]}</script>
+<meta name="generator" content="CraftPages">
+<link rel="stylesheet" href="/assets/craftpages-blocks.css">
+<link rel="alternate" type="application/rss+xml" title="mynotesfromtoday.com" href="/blog/feed.xml">
+<meta name="craftpages:post" content="19c6f5a7a632">
+<meta name="craftpages:excerpt" content="auto">
+<meta name="craftpages:cover" content="/assets/img/putting-customers-first.efa6e4.jpg">
+<meta property="article:published_time" content="2026-12-19T12:30:54.459Z">
+<meta property="article:modified_time" content="2026-12-19T12:34:38.042Z">
+<meta property="article:tag" content="SureCart">
+<meta property="article:tag" content="Subscriptions">
+<meta property="article:section" content="Reflections">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="container header-inner">
+    <a class="brand" href="/" aria-label="My Notes from Today, home"><span class="brand-main">my notes<span class="brand-dot">.</span></span><span class="brand-sub">FROM TODAY</span></a>
+    <nav class="site-nav" aria-label="Main navigation"><a href="/blog/" class="nav-parent" aria-current="page">Notes</a><a href="/about/">About</a><a href="/contact/" class="nav-contact">Contact</a></nav>
+  </div></header>
+  <main id="main"><div class="container"><header class="article-header"><p class="eyebrow">From the notebook</p><h1>My SureCart Decision: Putting Customers First and Moving to Lifetime Licences</h1><p class="lead"><br></p><div class="meta"><span class="topic">SureCart</span> <span class="topic">Subscriptions</span><time datetime="2026-12-19">December 19, 2026</time><span></span></div></header><div class="article-layout"><article class="prose"><!-- craftpages:body -->
+<!-- wp:paragraph -->
+<p>Earlier this month, I published an article entitled <a href="https://mynotesfromtoday.com/blog/why-i-fear-its-time-for-me-to-give-up-on-surecart/">Why I Fear It's Time for Me to Give Up on SureCart</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>In that article, I explored some of the reasons why I'm increasingly considering moving several of my websites away from SureCart, particularly around payment flexibility, Merchant of Record solutions and the challenges of selling digital products internationally.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Since writing that article, I've spent quite a bit of time thinking about what such a move would mean.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Not necessarily for me, but for the people who have already purchased products from me.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>And I've come to a decision that I feel is worth sharing.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">My Business Decisions Shouldn't Become My Customers' Problems</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>One of the things that's particularly important to me when running a business is fairness.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I appreciate that businesses need to make money. They need to evolve, adapt to changing circumstances and occasionally make decisions that might not have been anticipated when they originally started selling a product.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>But I also think there's a responsibility to consider the people who have supported that business along the way.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>My customers didn't choose SureCart.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I did.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>They purchased software from me because it solved a problem they had, provided functionality they needed or made something they were doing a little easier.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The underlying e-commerce platform, payment infrastructure and licensing arrangements were decisions I made on their behalf.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>It therefore doesn't seem particularly fair to me that changing those arrangements should create an inconvenience for them.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I don't want customers to find themselves having to purchase something again, recreate an account, replace a licence key or worry about whether software they've already paid for will suddenly stop working because I've decided to change my e-commerce platform.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>That's my problem to solve, not theirs.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">The Complexity of Moving Existing Subscriptions</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>One of the things I touched upon in my previous article was the complexity of migrating an established e-commerce website.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Moving products is relatively straightforward.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Moving customers, subscriptions, payment arrangements and software licences is considerably more complicated.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>There are potentially ways of migrating some of those things, depending on the platforms and payment providers involved. But even where a migration is technically possible, there's still the potential for something to go wrong.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>And when you're dealing with somebody else's money or their ability to access software they've purchased, I think there's a considerably higher standard of reliability that needs to be met.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I could spend the next few months trying to establish the best way of migrating existing subscriptions.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I could ask customers to recreate those subscriptions on a new platform.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I could potentially offer discounts or incentives to encourage them to move.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>But the more I've thought about it, the more I've questioned whether that's actually necessary.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>There's another option available to me.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Converting Existing Subscriptions to Lifetime Licences</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>I've made the decision that existing paid subscriptions on Really Useful Plugins, purchased before the 15th of December 2026, will be converted into lifetime licences for the products and packages those customers currently hold.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Their recurring subscriptions will be cancelled, and there will be no further payments associated with those existing licences.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>There won't be an additional charge for the conversion.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>There won't be a requirement to purchase an upgrade.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>And there won't be a reduction in the package or number of activations they've already purchased.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>By converting those licences to lifetime licences within the existing SureCart infrastructure, I can remove their dependency on an active paid subscription and ensure that a future change of e-commerce platform doesn't, in itself, cause their licences to expire.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>For as long as Really Useful Plugins continues to operate its store through SureCart, those customers will also continue to receive the product updates they would ordinarily have received through their subscriptions.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>When the time comes to move to another platform, their existing licences will remain associated with the legacy SureCart licensing infrastructure.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Their software will continue to work.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>And they won't need to do anything simply because I've decided to move.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Why I've Introduced a Cut-off Date</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>I've deliberately set the eligibility cut-off date as the 15th of December 2026, ahead of making this announcement publicly.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Any active subscription purchased before that date will qualify for the lifetime licence conversion. Subscriptions purchased on or after the 15th of December 2026 will remain standard subscriptions and will be subject to migration when we eventually move to a new platform.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The reason for this is relatively simple.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>This isn't intended to be a lifetime deal promotion or an incentive for people to purchase a subscription now in order to receive a lifetime licence.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>It's intended to recognise and reward the people who have already supported the business without any expectation of receiving something additional in return.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Whilst I'm happy to absorb the commercial cost of doing something positive for those existing customers, I also need to ensure that Really Useful Plugins remains a financially sustainable business capable of continuing to develop and maintain its products.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Customers purchasing subscriptions from the 15th of December onwards will, of course, continue to receive the products, updates and services associated with their purchases. I'll also endeavour to make any future migration process as straightforward as possible for them.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The difference is that those customers will be purchasing a subscription with the knowledge that a change of e-commerce platform is being considered and that their subscription may need to be moved in the future.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I think there's a reasonable distinction between protecting customers from a change they couldn't have anticipated when they originally purchased and setting clear expectations for customers purchasing from this point onwards.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Ultimately, fairness works both ways. I want to be fair to my existing customers, transparent with my new customers and responsible about the long-term sustainability of the business itself.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Lifetime Licences and Lifetime Updates Are Two Different Things</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>I do think it's important to explain the distinction between a lifetime licence and lifetime updates.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Software development has an ongoing cost.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>WordPress changes. PHP changes. Third-party plugins change. New functionality needs developing, compatibility needs maintaining and problems need investigating.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Moving existing customers to lifetime licences doesn't remove those costs, and I'm not making a commitment to provide unlimited future feature updates indefinitely.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Once Really Useful Plugins moves away from SureCart, regular product updates will be distributed through whichever platform I ultimately decide to use.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Existing customers will have the opportunity to take out a new subscription if they wish to continue receiving those updates.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>But that will be entirely their choice.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>If the software they've already purchased does everything they need it to do, and they're happy continuing to use it, there will be no obligation to subscribe again.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Their existing licence won't expire simply because they choose not to.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I'll also endeavour to continue making important security updates available through the legacy SureCart infrastructure where necessary and technically possible, even after the migration.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I don't particularly like the idea of leaving somebody exposed to a security issue simply because they've chosen not to pay for additional functionality.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Of course, no developer can guarantee that an older version of a plugin will remain compatible with every future version of WordPress, PHP or the other software it interacts with.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>But there's a significant difference between software eventually becoming incompatible because the wider ecosystem has changed and deliberately preventing somebody from using it because their subscription has ended.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>It's the latter that I want to avoid as a consequence of this migration.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">There Is a Commercial Cost to This Decision</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>I'm not unaware of the commercial implications of what I'm doing.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>By cancelling existing recurring subscriptions and converting them into lifetime licences, I'm voluntarily giving up a source of recurring revenue.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Some of those customers may never purchase another subscription from me.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Some may continue using the software they've already purchased for many years without spending another penny.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>And that's absolutely fine.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>They've already supported the business.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>They've already made a financial contribution towards the development of the products they're using.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>In many cases, they've supported relatively small, independently developed products when there were considerably larger and more established alternatives available to them.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I think that counts for something.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I could look at this purely as a financial decision and try to preserve as much recurring revenue as possible throughout the migration.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>But I don't think that would necessarily be the right decision.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>There's value in goodwill. There's value in trust. And there's value in knowing that I've treated people in a way that I'd be happy to be treated myself.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Not everything needs to be measured against the immediate financial return it generates.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Treating Customers the Way I'd Like to Be Treated</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>I spend a considerable amount of money on software myself.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I purchase WordPress plugins, subscriptions, lifetime deals, development tools and various other services that help me do the things I want to do.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>And, like most people who purchase software regularly, I've had experiences that have influenced how I feel about particular businesses.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Sometimes those experiences have been particularly positive.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Sometimes they've been considerably less so.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>One of the things I appreciate most as a customer is when a business acknowledges that a decision it has made might have an impact on me and takes steps to minimise that impact.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I don't expect businesses to stand still.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I don't expect every product I purchase to be maintained forever.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I don't expect developers to work for free.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>But I do appreciate being treated fairly when something changes.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>And I think it's important that I apply those same expectations to my own business.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>It would be somewhat hypocritical of me to criticise other software businesses for the way they handle changes to licensing, pricing or product availability if I wasn't prepared to consider those same issues when making decisions of my own.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Customer fairness shouldn't simply be something I expect from the businesses I purchase from.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>It should also be something people can expect from me.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Does This Mean I've Made a Final Decision About SureCart?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Not entirely.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>My intention is to begin properly exploring the alternatives early in 2027.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The availability of Merchant of Record solutions remains the primary motivation behind that work. As a UK-based business selling digital products internationally, I increasingly feel that having access to that type of payment infrastructure makes sense for me.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>There are several interesting alternatives available, and I want to spend some time establishing which of them is most appropriate for Really Useful Plugins and my other websites.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I'm not committing to a particular replacement platform at this stage.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Nor am I suggesting that this is the end of my involvement with SureCart.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>As I explained in my previous article, there's a distinction between developing products for an ecosystem and choosing to operate my own businesses within that ecosystem.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I still intend to support the products I've developed for SureCart.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Moving my own store doesn't change that.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>And if SureCart were to introduce suitable Merchant of Record integrations or provide a viable route for third-party developers to implement them, I'd quite happily reconsider my position.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>But I don't think I need to wait until a final decision has been made before doing something positive for my existing customers.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Even if I ultimately decide to remain with SureCart, I'm comfortable with the decision to convert these subscriptions.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">A Little Christmas Gift</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Given that we're approaching Christmas, it seems like a particularly appropriate time to do this.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Rather than waiting until I've established exactly how and when a migration might take place, I've decided to begin converting eligible subscriptions now, with the 15th of December 2026 serving as the eligibility cut-off.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Affected customers will receive an email explaining the change and confirming the details of their licence.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I'd like them to consider it a Christmas gift, rather than a promotional offer. It's a thank-you for the support they've already given me, not an incentive to make a new purchase.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>There are no strings attached, no requirement to purchase something else and no expectation that they'll take out another subscription when a new store launches.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>It's simply a thank-you for the support they've already given me.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>If, at some point in the future, they decide that the additional functionality and updates I'm developing are worth paying for, I'll be delighted to have their continued support.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>If they don't, I hope the software they've already purchased continues to serve them well.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Building a Business I'd Be Happy to Be a Customer Of</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Really Useful Plugins is still a relatively small business.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>There are plenty of things I'd like to achieve with it, plenty of products I'd like to develop and plenty of improvements I'd like to make to the way it operates.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>But as it grows, I don't want to lose sight of the kind of business I actually want to run.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I want to develop useful software.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I want to charge fairly for the work that goes into developing and maintaining it.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I want to be transparent about the decisions I make.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>And, perhaps most importantly, I want people who purchase something from me to feel that they've been treated fairly, even when the circumstances surrounding that purchase change.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I won't necessarily get everything right. There will undoubtedly be decisions I make in the future that some people disagree with.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>But I hope that the reasoning behind those decisions will be something I can explain and stand behind.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>In this particular instance, converting existing subscriptions into lifetime licences feels like the right thing to do.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>It gives me the freedom to explore what's best for the future of the business without unnecessarily disrupting the people who have helped me get this far.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>And it gives those customers the freedom to decide whether they want to continue financially supporting future development, rather than making that decision a condition of continuing to use something they've already purchased.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I think that's a considerably better starting point for whatever comes next.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>After all, if I'm moving away from a platform because I feel it no longer meets the needs of my business, the last thing I want to do is make my own customers feel that my business no longer meets theirs.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Thank you to everyone who has supported Really Useful Plugins so far.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>And, of course, Merry Christmas and a Happy New Year.</p>
+<!-- /wp:paragraph -->
+<!-- /craftpages:body --></article></div></div></main>
+  <footer class="site-footer"><div class="container">
+    <div class="footer-top"><div><a class="brand brand-footer" href="/" aria-label="My Notes from Today, home"><span class="brand-main">my notes<span class="brand-dot">.</span></span><span class="brand-sub">FROM TODAY</span></a><p>Curiosity, experiments and considered opinions. Written one note at a time.<br>I’m dyslexic and use tools, including AI, to help format and improve my work. They aren’t perfect, but I do my best.</p></div>
+      <nav class="footer-links" aria-label="Footer navigation"><a href="/blog/" aria-current="page">All notes</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/feed.xml">RSS</a><a href="https://techarticles.co.uk/" rel="noopener noreferrer">TechArticles ↗</a></nav>
+    </div><div class="footer-bottom"><span>© 2026 My Notes from Today</span><span>Made for reading, wherever you are.</span></div>
+  </div></footer>
+  
+</body>
+</html>
